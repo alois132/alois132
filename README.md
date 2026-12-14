@@ -1,41 +1,92 @@
-  <div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=34&pause=1000&color=1FF7C6&width=435&lines=go+run+main.go" alt="Typing SVG" /></a>
-  </div>
-  
-## Hi Here 👋
-
-✨ ✨ ✨
-👋 I'm alois(阿洛伊斯)
-
-🔭 I'm a backend engineer and a master at training AI — yes, I make machines behave.
-
-🌱 I’m currently learning dgut
-
-😂 Some items belong to my openclaw, for exmaple, growth-tracker.
-
-🤔 I master Golang
-
-📫 My blog is [here](https://alois132.github.io/)
-
-## My Skills
-
-  <p algin="right" width="320px">
-      <img height="50" src="https://camo.githubusercontent.com/8e9173962f376d3d3de2ec9e2e073681cbdb0720d2ac5b19ac685adbbdada10c/68747470733a2f2f70726f66696c696e61746f722e7269736861762e6465762f736b696c6c732d6173736574732f676f2d6f726967696e616c2e737667" width="50" alt="html" style="max-width: 100%;">
-      <img height="50" src="https://camo.githubusercontent.com/f3f277416b626cdefa735a7861d235d491efc56a7968239179d03ed37ea0b1d2/68747470733a2f2f70726f66696c696e61746f722e7269736861762e6465762f736b696c6c732d6173736574732f72656469732d6f726967696e616c2d776f72646d61726b2e737667" width="50" alt="css" style="max-width: 100%;">
-      <!-- <img height="50" src="https://user-images.githubusercontent.com/86986628/186025766-5e1b4a99-194c-44c0-a345-791cc0910038.svg" width="50" alt="javascript" style="max-width: 100%;"> -->
-      <!-- <img height="50" src="https://user-images.githubusercontent.com/86986628/186025841-0c104922-84d3-44ef-9dd4-328e62160068.svg" width="50" alt="react" style="max-width: 100%;"> -->
-      <!-- <img height="50" src="https://user-images.githubusercontent.com/86986628/186042940-666ff3ee-03b6-4ca3-b3a6-8639e84dc642.png" width="50" alt="next" style="max-width: 100%;"> -->
-      <!-- <img height="50" src="https://user-images.githubusercontent.com/86986628/186025974-69e906d5-5c58-4daa-b030-a6ef776049e2.svg" width="50" alt="typescript" style="max-width: 100%;"> -->
-      <img height="50" src="https://user-images.githubusercontent.com/86986628/166917507-ef0f9853-8cf3-4c2c-8144-7ca820a6f81a.svg" width="50" alt="C++" style="max-width: 100%;">
-      <!-- <img height="50" src="https://user-images.githubusercontent.com/86986628/186611812-c849fb14-df32-4419-9d9b-e455494e6062.svg" width="50" alt="mongo" style="max-width: 100%;"> -->
-      <img height="50" src="https://user-images.githubusercontent.com/86986628/166917553-eccece2f-4ad0-4cb1-aa24-01fa956999ec.svg" width="50" alt="mysql" style="max-width: 100%;">
-      <img height="50" src="https://user-images.githubusercontent.com/86986628/186027351-fe0c9195-6392-42d2-8991-f21f4cda82a7.svg" width="50" alt="firebase" style="max-width: 100%;">
-      <img height="50" src="https://user-images.githubusercontent.com/86986628/186045243-ceb3052a-8fb2-44ad-9a8a-ce445a21235f.png" width="50" alt="docker" style="max-width: 100%;">
-      <img height="50" src="https://user-images.githubusercontent.com/86986628/186045949-1fb8064c-414e-4cf2-a3ca-c924a2e78cbc.png" width="50" alt="git" style="max-width: 100%;">
-      <img height="50" src="https://user-images.githubusercontent.com/86986628/186612155-d7d06a1d-ddc9-4049-81cf-50ebad958c7b.svg" width="50" alt="gitlab" style="max-width: 100%;">
-      <img height="50" src="https://user-images.githubusercontent.com/86986628/186612756-58211f7d-f4fa-492b-9db1-434abc0a4083.svg" width="50" alt="linux" style="max-width: 100%;">
-  </p>
-  
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=kkb-1&&style=flat-square" align="center" />
+  <a href="https://github.com/alois132">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1200&color=1FF7C6&center=true&vCenter=true&width=600&lines=%24+go+run+main.go;backend+engineer+%C2%B7+golang;I+make+machines+behave" alt="go run main.go" />
+  </a>
+</div>
+
+<h3 align="center">Hi, I'm alois（阿洛伊斯）👋</h3>
+
+<div align="center">
+  <a href="https://github.com/alois132?tab=followers">
+    <img src="https://img.shields.io/github/followers/alois132?label=Followers&style=flat-square&color=1FF7C6&labelColor=0D1117" alt="Followers" />
+  </a>
+  <a href="https://alois132.github.io/">
+    <img src="https://img.shields.io/badge/Blog-alois132.github.io-1FF7C6?style=flat-square&labelColor=0D1117" alt="Blog" />
+  </a>
+  <img src="https://hits.sh/github.com/alois132.svg?style=flat-square&label=Profile%20views&color=1FF7C6&labelColor=0D1117" alt="Profile views" />
+</div>
+
+<br>
+
+<table>
+<tr>
+<td width="56%" valign="top">
+
+**关于我**
+
+- 🔭 后端工程师，主 Golang，也写 C++ / SQL
+- 🤖 「擅长训练 AI」不是玩笑 —— 让机器听话比让人听话容易
+- 🌱 正在学 dgut
+- 🧪 部分仓库属于我的 openclaw，比如 growth-tracker
+- 📫 博客：[alois132.github.io](https://alois132.github.io/)
+- 💬 欢迎聊 Go、并发、可观测性、AI Agent
+
+</td>
+<td width="44%" valign="top">
+
+**常用技术栈**
+
+<img src="https://skillicons.dev/icons?i=go,redis,cpp,mysql,docker,git,gitlab,linux,kubernetes,postgres,nginx,grafana,vim&perline=5&theme=dark" alt="Tech stack" />
+
+</td>
+</tr>
+</table>
+
+<h3 align="center">GitHub 数据</h3>
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=alois132&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&bg_color=0D1117&title_color=1FF7C6&icon_color=1FF7C6&text_color=C9D1D9&border_color=30363D" alt="GitHub stats" />
+  <img height="170" src="https://streak-stats.demolab.com?user=alois132&hide_border=true&background=0D1117&ring=1FF7C6&fire=1FF7C6&currStreakLabel=1FF7C6&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Contribution streak" />
+</div>
+
+<div align="center">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alois132&theme=github_dark" alt="Profile details" />
+</div>
+
+<div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alois132&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=1FF7C6&text_color=C9D1D9&border_color=30363D" alt="Top languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=alois132&theme=github_dark" alt="Most commit language" />
+</div>
+
+<div align="center">
+  <img width="70%" src="https://github-contributor-stats.vercel.app/api?username=alois132&limit=6&combine_all_yearly_contributions=true&theme=dark" alt="Most contributed repos" />
+</div>
+
+<h3 align="center">3D 贡献图</h3>
+
+<div align="center">
+  <img width="92%" src="./profile-3d-contrib/profile-3d.svg" alt="3D contribution graph" />
+</div>
+
+<h3 align="center">贡献蛇</h3>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alois132/alois132/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alois132/alois132/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/alois132/alois132/output/github-snake.svg" alt="Contribution snake" />
+  </picture>
+</div>
+
+<h3 align="center">最近动态</h3>
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1FF7C6,100:0D1117&height=100&section=footer" alt="" />
+</div>
+
+<div align="center">
+  <sub>先让它能跑，再让它跑得久。</sub>
 </div>
