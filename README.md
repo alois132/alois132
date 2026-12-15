@@ -81,6 +81,8 @@
 <h3 align="center">最近动态</h3>
 
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#5102](https://github.com/deepcoldy/botmux/pull/5102) in [deepcoldy/botmux](https://github.com/deepcoldy/botmux)
+2. 💪 Opened PR [#5102](https://github.com/deepcoldy/botmux/pull/5102) in [deepcoldy/botmux](https://github.com/deepcoldy/botmux)
 <!--END_SECTION:activity-->
 
 <div align="center">
